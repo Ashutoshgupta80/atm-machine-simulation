@@ -1,0 +1,39 @@
+{
+  "transactions": [
+    {
+      "account_number": "1234567890",
+      "transaction_type": "balance_check",
+      "amount": 0,
+      "balance_after": 50000.0,
+      "timestamp": "2026-02-01T09:27:34.139846"
+    },
+    {
+      "account_number": "1234567890",
+      "transaction_type": "withdraw",
+      "amount": 1000.0,
+      "balance_after": 49000.0,
+      "timestamp": "2026-02-01T09:27:59.097544"
+    },
+    {
+      "account_number": "1234567890",
+      "transaction_type": "deposit",
+      "amount": 10000.0,
+      "balance_after": 59000.0,
+      "timestamp": "2026-02-01T09:31:24.132562"
+    },
+    {
+      "account_number": "5863796800",
+      "transaction_type": "deposit",
+      "amount": 10000000.0,
+      "balance_after": 10000000.0,
+      "timestamp": "2026-02-01T09:45:56.483822"
+    },
+    {
+      "account_number": "5863796800",
+      "transaction_type": "balance_check",
+      "amount": 0,
+      "balance_after": 10000000.0,
+      "timestamp": "2026-02-01T09:46:09.698862"
+    }
+  ]
+}

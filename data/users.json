@@ -1,0 +1,31 @@
+{
+  "users": [
+    {
+      "account_number": "1234567890",
+      "name": "John Doe",
+      "pin": "1234",
+      "balance": 59000.0,
+      "is_locked": false,
+      "failed_attempts": 0,
+      "created_at": "2024-01-15T10:30:00"
+    },
+    {
+      "account_number": "9876543210",
+      "name": "Jane Smith",
+      "pin": "5678",
+      "balance": 75500.5,
+      "is_locked": false,
+      "failed_attempts": 0,
+      "created_at": "2024-01-20T14:45:00"
+    },
+    {
+      "account_number": "5863796800",
+      "name": "Ashutosh Gupta",
+      "pin": "1532",
+      "balance": 10000000.0,
+      "is_locked": false,
+      "failed_attempts": 0,
+      "created_at": "2026-02-01T09:45:56.482774"
+    }
+  ]
+}
